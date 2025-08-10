@@ -1,0 +1,16 @@
+res://music.tscn::aaaf4ab5545879e0c175d84d555a59c0::1753928543::res://.godot/exported/133200997/export-bb6f876339c046e4ad1ca955812acf1e-music.scn
+res://scenes/enemy_1.tscn::eceb8a351a03da15f7d162aa24aae8fe::1753928543::res://.godot/exported/133200997/export-67c2c40d83307b3223e87595c86c7d25-enemy_1.scn
+res://scenes/enemy_2.tscn::14ee5ccb678722426087340f26c0c1cb::1753928543::res://.godot/exported/133200997/export-5563f15e2b2e9b984dc91201076cd679-enemy_2.scn
+res://scenes/enemy_3.tscn::3e89fce9b93bf9d1c8ddb11c4070d2a7::1753928543::res://.godot/exported/133200997/export-52509532f2394980877021c804c02823-enemy_3.scn
+res://scenes/enemy_kill_zone.tscn::2ffff7739795db17d385c757d9006bcf::1753928542::res://.godot/exported/133200997/export-f7d815de0a134eefd163bc900b288d16-enemy_kill_zone.scn
+res://scenes/kill_zone.tscn::510d3dc5e0d43550e95b3232f3ddc526::1753928542::res://.godot/exported/133200997/export-1cd5da8c23a7ca54aecb209d47883734-kill_zone.scn
+res://scenes/LevelManager.tscn::4dc482be916d8a1759f8172e74ff53b6::1753928543::res://.godot/exported/133200997/export-9f7e628c2d583ad0ee21b0a7a06008ed-LevelManager.scn
+res://scenes/level_1.tscn::439a6308fd8590e5ce615ea5b884cd8b::1753928542::res://.godot/exported/133200997/export-6887eba858c6ae48b5ca13a7525fa2f9-level_1.scn
+res://scenes/level_2.tscn::a93c37cc4a393e4f60a993deca2e0786::1753928543::res://.godot/exported/133200997/export-b9b238992d98ac928d045ce276500b1b-level_2.scn
+res://scenes/level_3.tscn::39a4d5844ad833db2fce2d2508765ee7::1753928543::res://.godot/exported/133200997/export-f582aaee991195987df126394c37c52f-level_3.scn
+res://scenes/level_4.tscn::2cbf6f11d5481d049778a1be2e601d21::1753928543::res://.godot/exported/133200997/export-4741c54eee2053813685b122475e2950-level_4.scn
+res://scenes/level_5.tscn::6d036c4febe4f18aea1d2e6d7dae7cec::1753928543::res://.godot/exported/133200997/export-b06cc8f34a71f97db7bdd5d2e770b978-level_5.scn
+res://scenes/Main.tscn::2a7968670f77a6b6e21c4e04a165d1de::1754240969::res://.godot/exported/133200997/export-4a24720ee5e787dbe30abc634fa3679d-Main.scn
+res://scenes/main_character.tscn::8395143854951a28427968ebf8edfdd5::1753928542::res://.godot/exported/133200997/export-25c4fc843010c1b3484438ff39d8b567-main_character.scn
+res://scenes/options.tscn::1945e809745292d9f92c695a178e03ae::1754240969::res://.godot/exported/133200997/export-6d4c40ac84d8b5db02eddff630ade0da-options.scn
+res://scenes/Tutorial.tscn::f9bfd6362470036023bab6e6931a48a0::1753928543::res://.godot/exported/133200997/export-5eb5768e92c946e04ad8f4c53153ce1a-Tutorial.scn

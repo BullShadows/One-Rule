@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dfvmcf6v4f2pr"
+path="res://.godot/imported/character_skeleton_mage_head_broken.obj-49c0b4715da4b1fb54eae95584df42bb.mesh"
+
+[deps]
+
+files=["res://.godot/imported/character_skeleton_mage_head_broken.obj-49c0b4715da4b1fb54eae95584df42bb.mesh"]
+
+source_file="res://Assets/GameAssets/CharPack/Char1Pack/Models/characters/obj/character_skeleton_mage_head_broken.obj"
+dest_files=["res://.godot/imported/character_skeleton_mage_head_broken.obj-49c0b4715da4b1fb54eae95584df42bb.mesh", "res://.godot/imported/character_skeleton_mage_head_broken.obj-49c0b4715da4b1fb54eae95584df42bb.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

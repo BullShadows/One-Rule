@@ -1,0 +1,15 @@
+AudioStreamPlayer2D
+Timer
+HSeparator
+VSeparator
+HBoxContainer
+Button
+CheckBox
+Label
+TextEdit
+HSlider
+CollisionShape2D
+Area2D
+AnimatedSprite2D
+CharacterBody2D
+AnimatableBody2D

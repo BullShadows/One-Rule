@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://xj80bdp56x3d"
+path="res://.godot/imported/Copper_Bars_Stack_Large.obj-eb777c455d631c904b1db7ba29adbe5a.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Copper_Bars_Stack_Large.obj-eb777c455d631c904b1db7ba29adbe5a.mesh"]
+
+source_file="res://Assets/GameAssets/Resources/Assets/obj/Copper_Bars_Stack_Large.obj"
+dest_files=["res://.godot/imported/Copper_Bars_Stack_Large.obj-eb777c455d631c904b1db7ba29adbe5a.mesh", "res://.godot/imported/Copper_Bars_Stack_Large.obj-eb777c455d631c904b1db7ba29adbe5a.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

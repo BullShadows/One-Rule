@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bevb68ftvyy4l"
+path="res://.godot/imported/character_skeleton_warrior_jaw_broken.obj-37c50bc2c1d22ca717f56940ef7d794c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/character_skeleton_warrior_jaw_broken.obj-37c50bc2c1d22ca717f56940ef7d794c.mesh"]
+
+source_file="res://Assets/GameAssets/CharPack/Char1Pack/Models/characters/obj/character_skeleton_warrior_jaw_broken.obj"
+dest_files=["res://.godot/imported/character_skeleton_warrior_jaw_broken.obj-37c50bc2c1d22ca717f56940ef7d794c.mesh", "res://.godot/imported/character_skeleton_warrior_jaw_broken.obj-37c50bc2c1d22ca717f56940ef7d794c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

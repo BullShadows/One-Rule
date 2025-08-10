@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c7ej5ayw2wqm"
+path="res://.godot/imported/character_skeleton_minion_body.obj-ae3062146e2fbd4e1d24a65db7af91d6.mesh"
+
+[deps]
+
+files=["res://.godot/imported/character_skeleton_minion_body.obj-ae3062146e2fbd4e1d24a65db7af91d6.mesh"]
+
+source_file="res://Assets/GameAssets/CharPack/Char1Pack/Models/characters/obj/character_skeleton_minion_body.obj"
+dest_files=["res://.godot/imported/character_skeleton_minion_body.obj-ae3062146e2fbd4e1d24a65db7af91d6.mesh", "res://.godot/imported/character_skeleton_minion_body.obj-ae3062146e2fbd4e1d24a65db7af91d6.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

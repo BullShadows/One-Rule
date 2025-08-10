@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bbv67y51cehra"
+path="res://.godot/imported/skeleton_helmet_full.obj-ac8a3187e8e280a63780ae3722ccf6c2.mesh"
+
+[deps]
+
+files=["res://.godot/imported/skeleton_helmet_full.obj-ac8a3187e8e280a63780ae3722ccf6c2.mesh"]
+
+source_file="res://Assets/GameAssets/CharPack/Char1Pack/Models/assets/obj/skeleton_helmet_full.obj"
+dest_files=["res://.godot/imported/skeleton_helmet_full.obj-ac8a3187e8e280a63780ae3722ccf6c2.mesh", "res://.godot/imported/skeleton_helmet_full.obj-ac8a3187e8e280a63780ae3722ccf6c2.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cwskotu2km3lk"
+path="res://.godot/imported/Gold_Nugget_Large.obj-c919a1ea538da268ee6ff92a01441e66.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Gold_Nugget_Large.obj-c919a1ea538da268ee6ff92a01441e66.mesh"]
+
+source_file="res://Assets/GameAssets/Resources/Assets/obj/Gold_Nugget_Large.obj"
+dest_files=["res://.godot/imported/Gold_Nugget_Large.obj-c919a1ea538da268ee6ff92a01441e66.mesh", "res://.godot/imported/Gold_Nugget_Large.obj-c919a1ea538da268ee6ff92a01441e66.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

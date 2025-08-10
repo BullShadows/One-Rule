@@ -1,0 +1,265 @@
+[gd_scene load_steps=33 format=3 uid="uid://b4j0kx3ydfs4f"]
+
+[ext_resource type="Script" uid="uid://cf44b4xcyrsl7" path="res://Scripts/enemy_2.gd" id="1_48bj6"]
+[ext_resource type="Texture2D" uid="uid://cih1s2eakj4oy" path="res://Assets/GameAssets/Enemy's/Enemy3Run.png" id="2_qit8y"]
+[ext_resource type="Texture2D" uid="uid://kx03a6ppvreu" path="res://Assets/GameAssets/Enemy's/Enemy3Hurt.png" id="3_4gdgy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8n4gd"]
+size = Vector2(20, 28)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pfsys"]
+size = Vector2(9, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b0mq0"]
+atlas = ExtResource("3_4gdgy")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nvvil"]
+atlas = ExtResource("3_4gdgy")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4bpsv"]
+atlas = ExtResource("3_4gdgy")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_43q5g"]
+atlas = ExtResource("3_4gdgy")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ks35w"]
+atlas = ExtResource("3_4gdgy")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pg8t5"]
+atlas = ExtResource("3_4gdgy")
+region = Rect2(64, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ic5y"]
+atlas = ExtResource("3_4gdgy")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_umd5d"]
+atlas = ExtResource("3_4gdgy")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_migwv"]
+atlas = ExtResource("3_4gdgy")
+region = Rect2(64, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kqq5b"]
+atlas = ExtResource("3_4gdgy")
+region = Rect2(0, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_apkxo"]
+atlas = ExtResource("3_4gdgy")
+region = Rect2(32, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l5xpr"]
+atlas = ExtResource("3_4gdgy")
+region = Rect2(64, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_plxki"]
+atlas = ExtResource("2_qit8y")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0o7g4"]
+atlas = ExtResource("2_qit8y")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mdifi"]
+atlas = ExtResource("2_qit8y")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tvefu"]
+atlas = ExtResource("2_qit8y")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fhldr"]
+atlas = ExtResource("2_qit8y")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bc858"]
+atlas = ExtResource("2_qit8y")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q3cx2"]
+atlas = ExtResource("2_qit8y")
+region = Rect2(0, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7523r"]
+atlas = ExtResource("2_qit8y")
+region = Rect2(32, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0a8yw"]
+atlas = ExtResource("2_qit8y")
+region = Rect2(0, 128, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wd3wd"]
+atlas = ExtResource("2_qit8y")
+region = Rect2(32, 128, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ylnpg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b0mq0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nvvil")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4bpsv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_43q5g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ks35w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pg8t5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7ic5y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_umd5d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_migwv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kqq5b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_apkxo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l5xpr")
+}],
+"loop": false,
+"name": &"Hurt",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_plxki")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0o7g4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mdifi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tvefu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fhldr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bc858")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q3cx2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7523r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0a8yw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wd3wd")
+}],
+"loop": true,
+"name": &"Run",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c1uo6"]
+size = Vector2(6, 28)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5vmk1"]
+bg_color = Color(0.223103, 0.223103, 0.223103, 1)
+border_color = Color(0.151276, 0.151276, 0.151276, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fbdsc"]
+bg_color = Color(0.577569, 0.0437634, 1.92523e-07, 1)
+border_color = Color(0.151276, 0.151276, 0.151276, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+anti_aliasing = false
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0nsm5"]
+size = Vector2(178, 105)
+
+[node name="Enemy2" type="CharacterBody2D"]
+script = ExtResource("1_48bj6")
+
+[node name="EnterHitbox" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 4
+
+[node name="Hitbox" type="CollisionShape2D" parent="EnterHitbox"]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_8n4gd")
+
+[node name="PlatformCollision" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 2)
+shape = SubResource("RectangleShape2D_pfsys")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_ylnpg")
+animation = &"Hurt"
+
+[node name="AtkBox" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 2
+
+[node name="Atk" type="CollisionShape2D" parent="AtkBox"]
+position = Vector2(7, 2)
+shape = SubResource("RectangleShape2D_c1uo6")
+
+[node name="HealthBar" type="ProgressBar" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -11.0
+offset_top = -17.0
+offset_right = 12.0
+offset_bottom = -13.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/background = SubResource("StyleBoxFlat_5vmk1")
+theme_override_styles/fill = SubResource("StyleBoxFlat_fbdsc")
+value = 100.0
+show_percentage = false
+
+[node name="AtkTimer" type="Timer" parent="."]
+
+[node name="CanAtk" type="Timer" parent="."]
+
+[node name="DyingTimer" type="Timer" parent="."]
+
+[node name="PlayerDetection" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerDetection"]
+shape = SubResource("RectangleShape2D_0nsm5")
+
+[connection signal="area_entered" from="EnterHitbox" to="." method="_on_enter_hitbox_area_entered"]
+[connection signal="area_entered" from="AtkBox" to="." method="_on_atk_box_area_entered"]
+[connection signal="area_exited" from="AtkBox" to="." method="_on_atk_box_area_exited"]
+[connection signal="timeout" from="AtkTimer" to="." method="_on_atk_timer_timeout"]
+[connection signal="timeout" from="CanAtk" to="." method="_on_can_atk_timeout"]
+[connection signal="timeout" from="DyingTimer" to="." method="_on_dying_timer_timeout"]
+[connection signal="body_entered" from="PlayerDetection" to="." method="_on_player_detection_body_entered"]
+[connection signal="body_exited" from="PlayerDetection" to="." method="_on_player_detection_body_exited"]
